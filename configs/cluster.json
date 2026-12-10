@@ -1,0 +1,9 @@
+{
+  "service": "demo",
+  "replicas": 2,
+  "payload_port": 9100,
+  "scale_up_active_requests": 5,
+  "scale_down_active_requests": 1,
+  "reconcile_interval_seconds": 5,
+  "node_timeout_seconds": 15
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=Cluster Platform Agent
+After=network.target
+[Service]
+Type=simple
+WorkingDirectory=/opt/cluster-platform
+Environment=CONTROLLER_URL=http://CONTROLLER_PRIVATE_IP:8080
+Environment=AGENT_ID=node-1
+Environment=AGENT_LISTEN=:8090
+Environment=PAYLOAD_BASE_PORT=9100
+ExecStart=/opt/cluster-platform/bin/agent
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=multi-user.target

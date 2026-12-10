@@ -1,0 +1,12 @@
+[Unit]
+Description=Cluster Platform Controller
+After=network.target
+[Service]
+Type=simple
+WorkingDirectory=/opt/cluster-platform
+Environment=CONTROLLER_LISTEN=:8080
+ExecStart=/opt/cluster-platform/bin/controller
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=multi-user.target
